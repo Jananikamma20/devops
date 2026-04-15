@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 hello git
+=======
+Hello github
+>>>>>>> 9d6aa78 (initial commit)
